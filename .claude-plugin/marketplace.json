@@ -1,0 +1,5 @@
+{
+  "name": "smoky-dusk",
+  "owner": { "name": "smoky-dusk" },
+  "plugins": [{ "name": "smoky-dusk", "source": "./" }]
+}
